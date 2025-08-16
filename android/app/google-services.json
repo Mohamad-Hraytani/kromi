@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "130261380914",
+    "firebase_url": "https://kromi-48616-default-rtdb.firebaseio.com",
+    "project_id": "kromi-48616",
+    "storage_bucket": "kromi-48616.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:130261380914:android:645cb1b5565081c998312b",
+        "android_client_info": {
+          "package_name": "com.example.kromi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAW0QpLXmY5QJ2NC0bRyNjYv_Q0CfecKFU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
